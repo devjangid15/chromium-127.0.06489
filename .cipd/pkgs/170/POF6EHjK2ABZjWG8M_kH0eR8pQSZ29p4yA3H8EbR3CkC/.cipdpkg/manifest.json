@@ -1,0 +1,14 @@
+{
+  "format_version": "1.1",
+  "package_name": "skia/tools/goldctl/linux-amd64",
+  "install_mode": "copy",
+  "actual_install_mode": "copy",
+  "files": [
+    {
+      "name": "goldctl",
+      "size": 26399925,
+      "executable": true,
+      "hash": "z3yUv0aWFgMU0Gx-yqUfa_FZ7c402Sec-dEz1Wmb-64C"
+    }
+  ]
+}
